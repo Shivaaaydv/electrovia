@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electrovia — Powering the Next Generation of Electronics</title>
+  <meta name="description" content="Electrovia designs, prototypes and manufactures smart electronics — PCB design, embedded systems, IoT and EV power electronics, from idea to mass production." />
+  <meta property="og:title" content="Electrovia — Powering the Next Generation of Electronics" />
+  <meta property="og:description" content="From concept to mass production: PCB design, embedded systems, IoT and EV power electronics." />
+  <meta name="theme-color" content="#070b1a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="circuit-bg" aria-hidden="true"></canvas>
+  <div class="glow glow-1" aria-hidden="true"></div>
+  <div class="glow glow-2" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Electrovia home">
+        <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#lg)"/>
+          <path d="M22 7 L12 22 H19 L17 33 L28 17 H21 Z" fill="#070b1a"/>
+        </svg>
+        <span>Electro<b>via</b></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#industries">Industries</a>
+        <a href="#process">Process</a>
+        <a href="#investors">Investors</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill reveal"><span class="dot"></span> Now accepting Q1 2027 production slots</span>
+          <h1 class="reveal">Powering the next generation of <span class="grad-text typed" id="typed">smart electronics</span></h1>
+          <p class="lead reveal">Electrovia turns bold hardware ideas into reliable, market‑ready products. PCB design, embedded firmware, IoT and EV power electronics — engineered, prototyped and manufactured under one roof.</p>
+          <div class="hero-cta reveal">
+            <a href="#contact" class="btn btn-primary">Start Your Project
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#investors" class="btn btn-ghost">Investor Overview</a>
+          </div>
+          <div class="hero-trust reveal">
+            <div class="avatars"><span>A</span><span>K</span><span>R</span><span>+</span></div>
+            <p><strong>120+ products</strong> shipped for startups &amp; enterprises</p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="chip-wrap" id="chip-wrap">
+            <svg class="board" viewBox="0 0 400 400">
+              <defs>
+                <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+                <radialGradient id="core" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#1e2a55"/><stop offset="1" stop-color="#0b1130"/></radialGradient>
+              </defs>
+              <g class="traces" stroke="url(#trace)" stroke-width="2" fill="none" stroke-linecap="round">
+                <path d="M200 120 V40 H80"/><path d="M230 120 V70 H340"/><path d="M170 120 V90 H40"/>
+                <path d="M200 280 V360 H320"/><path d="M170 280 V330 H60"/><path d="M230 280 V310 H370"/>
+                <path d="M120 200 H30 V140"/><path d="M120 230 H70 V300"/><path d="M280 200 H370 V130"/><path d="M280 170 H320 V60"/>
+              </g>
+              <g class="pulses" fill="#67e8f9">
+                <circle r="3"><animateMotion dur="3s" repeatCount="indefinite" path="M200 120 V40 H80"/></circle>
+                <circle r="3"><animateMotion dur="3.6s" repeatCount="indefinite" path="M230 280 V310 H370"/></circle>
+                <circle r="3"><animateMotion dur="2.8s" repeatCount="indefinite" path="M120 200 H30 V140"/></circle>
+                <circle r="3"><animateMotion dur="4s" repeatCount="indefinite" path="M280 170 H320 V60"/></circle>
+                <circle r="3"><animateMotion dur="3.2s" repeatCount="indefinite" path="M170 280 V330 H60"/></circle>
+              </g>
+              <g fill="#22d3ee">
+                <circle cx="80" cy="40" r="5"/><circle cx="340" cy="70" r="5"/><circle cx="40" cy="90" r="5"/><circle cx="320" cy="360" r="5"/>
+                <circle cx="60" cy="330" r="5"/><circle cx="370" cy="310" r="5"/><circle cx="30" cy="140" r="5"/><circle cx="70" cy="300" r="5"/>
+                <circle cx="370" cy="130" r="5"/><circle cx="320" cy="60" r="5"/>
+              </g>
+              <g class="pins" fill="#334155">
+                <rect x="160" y="108" width="8" height="14" rx="2"/><rect x="180" y="108" width="8" height="14" rx="2"/><rect x="200" y="108" width="8" height="14" rx="2"/><rect x="220" y="108" width="8" height="14" rx="2"/>
+                <rect x="160" y="278" width="8" height="14" rx="2"/><rect x="180" y="278" width="8" height="14" rx="2"/><rect x="200" y="278" width="8" height="14" rx="2"/><rect x="220" y="278" width="8" height="14" rx="2"/>
+                <rect x="108" y="160" width="14" height="8" rx="2"/><rect x="108" y="180" width="14" height="8" rx="2"/><rect x="108" y="200" width="14" height="8" rx="2"/><rect x="108" y="220" width="14" height="8" rx="2"/>
+                <rect x="278" y="160" width="14" height="8" rx="2"/><rect x="278" y="180" width="14" height="8" rx="2"/><rect x="278" y="200" width="14" height="8" rx="2"/><rect x="278" y="220" width="14" height="8" rx="2"/>
+              </g>
+              <rect x="120" y="120" width="160" height="160" rx="22" fill="url(#core)" stroke="url(#trace)" stroke-width="2"/>
+              <path d="M206 150 L176 202 H198 L192 250 L226 192 H204 Z" fill="url(#trace)" class="bolt"/>
+            </svg>
+            <div class="float-card fc-1"><span class="fc-ico">⚡</span><div><b>98.6%</b><small>First‑pass yield</small></div></div>
+            <div class="float-card fc-2"><span class="fc-ico">⏱</span><div><b>6 weeks</b><small>Idea → prototype</small></div></div>
+            <div class="float-card fc-3"><span class="fc-ico">🛰</span><div><b>IoT Ready</b><small>BLE · Wi‑Fi · LoRa</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="marquee" aria-label="Technologies we work with">
+          <div class="marquee-track">
+            <span>ARM Cortex‑M</span><span>ESP32</span><span>STM32</span><span>nRF52</span><span>Altium</span><span>KiCad</span><span>FreeRTOS</span><span>Zephyr</span><span>Embedded Linux</span><span>LoRaWAN</span><span>CAN Bus</span><span>BMS</span>
+            <span>ARM Cortex‑M</span><span>ESP32</span><span>STM32</span><span>nRF52</span><span>Altium</span><span>KiCad</span><span>FreeRTOS</span><span>Zephyr</span><span>Embedded Linux</span><span>LoRaWAN</span><span>CAN Bus</span><span>BMS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><b data-count="120" data-suffix="+">0</b><span>Products delivered</span></div>
+        <div class="stat reveal"><b data-count="45" data-suffix="+">0</b><span>Happy clients</span></div>
+        <div class="stat reveal"><b data-count="2.5" data-suffix="M+" data-decimals="1">0</b><span>Units manufactured</span></div>
+        <div class="stat reveal"><b data-count="99" data-suffix="%">0</b><span>On‑time delivery</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we do</span>
+          <h2>End‑to‑end electronics,<br/><span class="grad-text">engineered to scale</span></h2>
+          <p>One partner from the first sketch to the millionth unit. No hand‑offs, no gaps, no surprises.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 7h4v4H7zM15 7v10M7 15h4M11 11v6"/></svg></div>
+            <h3>PCB Design &amp; Layout</h3>
+            <p>Multi‑layer, HDI, rigid‑flex and high‑speed boards designed for signal integrity, thermal performance and manufacturability.</p>
+            <ul><li>Up to 16‑layer HDI</li><li>DFM / DFT reviews</li><li>SI / PI simulation</li></ul>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div>
+            <h3>Embedded Firmware</h3>
+            <p>Low‑power, secure firmware for microcontrollers and embedded Linux — with OTA updates, bootloaders and rigorous testing.</p>
+            <ul><li>RTOS &amp; bare‑metal</li><li>Secure boot &amp; OTA</li><li>Driver development</li></ul>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a14.5 14.5 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1.2"/></svg></div>
+            <h3>IoT &amp; Connectivity</h3>
+            <p>Connected devices with BLE, Wi‑Fi, LTE‑M and LoRa — plus cloud dashboards and mobile apps that bring your data to life.</p>
+            <ul><li>Device‑to‑cloud stack</li><li>Fleet management</li><li>Certification support</li></ul>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M10 9l-2 3h4l-2 3"/></svg></div>
+            <h3>EV &amp; Power Electronics</h3>
+            <p>Battery management systems, motor controllers, chargers and DC‑DC converters for the electric mobility revolution.</p>
+            <ul><li>BMS up to 800V</li><li>Motor control (FOC)</li><li>On‑board chargers</li></ul>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+            <h3>Rapid Prototyping</h3>
+            <p>Functional prototypes in weeks, not months. In‑house assembly, 3D‑printed enclosures and bring‑up so you can demo sooner.</p>
+            <ul><li>Quick‑turn PCBA</li><li>Enclosure design</li><li>Board bring‑up</li></ul>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg></div>
+            <h3>Manufacturing (EMS)</h3>
+            <p>SMT &amp; THT assembly, automated optical inspection, functional testing and box‑build — from 100 to 100,000+ units.</p>
+            <ul><li>AOI &amp; X‑ray inspection</li><li>Custom test jigs</li><li>Supply‑chain sourcing</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section section-alt" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Our products</span>
+          <h2>Ready‑to‑deploy <span class="grad-text">hardware platforms</span></h2>
+          <p>Proven building blocks that cut your time‑to‑market in half. Use them off the shelf or let us customise them for you.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist">
+          <button class="tab active" data-filter="all" role="tab">All</button>
+          <button class="tab" data-filter="iot" role="tab">IoT</button>
+          <button class="tab" data-filter="ev" role="tab">EV &amp; Energy</button>
+          <button class="tab" data-filter="industrial" role="tab">Industrial</button>
+        </div>
+
+        <div class="products">
+          <article class="product reveal" data-cat="iot">
+            <div class="product-art art-1"><svg viewBox="0 0 120 80"><rect x="20" y="15" width="80" height="50" rx="8"/><circle cx="45" cy="40" r="10"/><path d="M65 30h22M65 40h16M65 50h20"/></svg><span class="tag">IoT</span></div>
+            <h3>Nexa IoT Gateway</h3>
+            <p>Multi‑protocol edge gateway with BLE 5.3, Wi‑Fi 6, LoRaWAN and LTE‑M fallback.</p>
+            <div class="product-foot"><span>From ₹4,999</span><a href="#contact">Enquire →</a></div>
+          </article>
+          <article class="product reveal" data-cat="ev">
+            <div class="product-art art-2"><svg viewBox="0 0 120 80"><rect x="15" y="22" width="80" height="36" rx="6"/><rect x="95" y="33" width="8" height="14" rx="2"/><path d="M58 28l-10 14h10l-6 12"/></svg><span class="tag">EV</span></div>
+            <h3>VoltGuard BMS</h3>
+            <p>Smart 16S battery management system with active balancing, CAN and cloud telemetry.</p>
+            <div class="product-foot"><span>From ₹7,499</span><a href="#contact">Enquire →</a></div>
+          </article>
+          <article class="product reveal" data-cat="industrial">
+            <div class="product-art art-3"><svg viewBox="0 0 120 80"><rect x="20" y="12" width="80" height="56" rx="6"/><path d="M32 52l14-16 12 10 20-22 10 8"/></svg><span class="tag">Industrial</span></div>
+            <h3>SenseCore Monitor</h3>
+            <p>Predictive‑maintenance node with vibration, temperature &amp; current sensing and on‑device AI.</p>
+            <div class="product-foot"><span>From ₹3,299</span><a href="#contact">Enquire →</a></div>
+          </article>
+          <article class="product reveal" data-cat="ev">
+            <div class="product-art art-4"><svg viewBox="0 0 120 80"><circle cx="60" cy="40" r="24"/><circle cx="60" cy="40" r="8"/><path d="M60 16v8M60 56v8M36 40h8M76 40h8"/></svg><span class="tag">EV</span></div>
+            <h3>DriveX Motor Controller</h3>
+            <p>Field‑oriented BLDC/PMSM controller for 2‑ and 3‑wheelers, up to 5 kW continuous.</p>
+            <div class="product-foot"><span>From ₹9,999</span><a href="#contact">Enquire →</a></div>
+          </article>
+          <article class="product reveal" data-cat="iot">
+            <div class="product-art art-5"><svg viewBox="0 0 120 80"><rect x="40" y="10" width="40" height="60" rx="8"/><circle cx="60" cy="56" r="4"/><path d="M50 22h20M50 30h20M50 38h12"/></svg><span class="tag">IoT</span></div>
+            <h3>Pulse Wearable Kit</h3>
+            <p>Ultra‑low‑power wearable dev platform with nRF52, IMU, heart‑rate and 14‑day battery life.</p>
+            <div class="product-foot"><span>From ₹2,499</span><a href="#contact">Enquire →</a></div>
+          </article>
+          <article class="product reveal" data-cat="industrial">
+            <div class="product-art art-6"><svg viewBox="0 0 120 80"><rect x="18" y="18" width="84" height="44" rx="6"/><path d="M30 30h10v20H30zM48 30h10v20H48zM66 30h10v20H66zM84 30h6v20h-6z"/></svg><span class="tag">Industrial</span></div>
+            <h3>Relaya Smart PLC</h3>
+            <p>Compact DIN‑rail controller with Modbus, MQTT and a no‑code automation builder.</p>
+            <div class="product-foot"><span>From ₹6,499</span><a href="#contact">Enquire →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INDUSTRIES ============ -->
+    <section class="section" id="industries">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Industries</span>
+          <h2>Built for the sectors <span class="grad-text">shaping tomorrow</span></h2>
+        </div>
+        <div class="industries">
+          <div class="industry reveal"><span>🚗</span><h4>Electric Mobility</h4><p>BMS, chargers, telematics &amp; motor drives.</p></div>
+          <div class="industry reveal"><span>🏭</span><h4>Industry 4.0</h4><p>Smart sensors, PLCs &amp; predictive maintenance.</p></div>
+          <div class="industry reveal"><span>🩺</span><h4>MedTech</h4><p>Wearables &amp; patient monitoring devices.</p></div>
+          <div class="industry reveal"><span>🌾</span><h4>AgriTech</h4><p>Soil, weather &amp; irrigation IoT networks.</p></div>
+          <div class="industry reveal"><span>☀️</span><h4>Renewable Energy</h4><p>Solar inverters, MPPT &amp; energy storage.</p></div>
+          <div class="industry reveal"><span>🏠</span><h4>Smart Home</h4><p>Connected appliances, lighting &amp; security.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How we work</span>
+          <h2>From idea to production <span class="grad-text">in 5 clear steps</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="step reveal"><span class="step-num">01</span><h4>Discover</h4><p>We map your requirements, target cost, certifications and timeline in a free consultation.</p></li>
+          <li class="step reveal"><span class="step-num">02</span><h4>Design</h4><p>Schematics, PCB layout, firmware architecture and enclosure — reviewed with you weekly.</p></li>
+          <li class="step reveal"><span class="step-num">03</span><h4>Prototype</h4><p>Functional samples built and tested in‑house, ready for demos and investor pitches.</p></li>
+          <li class="step reveal"><span class="step-num">04</span><h4>Validate</h4><p>EMC pre‑compliance, environmental and reliability testing to de‑risk certification.</p></li>
+          <li class="step reveal"><span class="step-num">05</span><h4>Manufacture</h4><p>Scaled production with full traceability, quality control and global logistics.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY / ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">Why Electrovia</span>
+          <h2>Engineering excellence <span class="grad-text">meets startup speed</span></h2>
+          <p>We started Electrovia because building hardware was too slow, too fragmented and too expensive. Today our team of engineers, designers and manufacturing specialists helps founders and enterprises ship world‑class products — faster.</p>
+          <div class="checks">
+            <div><span>✓</span>Single point of contact from concept to delivery</div>
+            <div><span>✓</span>Transparent, milestone‑based pricing</div>
+            <div><span>✓</span>Your IP stays 100% yours — always</div>
+            <div><span>✓</span>Designed for CE, FCC, BIS &amp; AIS‑156 compliance</div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="bento">
+            <div class="bento-item b-big"><b>40%</b><span>lower BOM cost on average through smart component selection</span></div>
+            <div class="bento-item"><b>3×</b><span>faster time‑to‑market</span></div>
+            <div class="bento-item"><b>24/7</b><span>engineering support</span></div>
+            <div class="bento-item b-wide"><b>ISO 9001‑aligned</b><span>quality processes with end‑to‑end traceability</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INVESTORS ============ -->
+    <section class="section investors" id="investors">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">For investors</span>
+          <h2>A <span class="grad-text">$1 trillion</span> opportunity,<br/>built from the circuit up</h2>
+          <p>Electronics manufacturing is being reshored, electrified and connected. Electrovia sits at the intersection of all three.</p>
+        </div>
+
+        <div class="inv-grid">
+          <div class="inv-card reveal">
+            <h4>Market tailwinds</h4>
+            <div class="bar-row"><span>EV electronics</span><div class="bar"><i style="--w:88%"></i></div><em>22% CAGR</em></div>
+            <div class="bar-row"><span>Industrial IoT</span><div class="bar"><i style="--w:74%"></i></div><em>18% CAGR</em></div>
+            <div class="bar-row"><span>EMS outsourcing</span><div class="bar"><i style="--w:60%"></i></div><em>14% CAGR</em></div>
+            <div class="bar-row"><span>Smart wearables</span><div class="bar"><i style="--w:52%"></i></div><em>12% CAGR</em></div>
+            <small class="muted">Indicative industry growth estimates.</small>
+          </div>
+
+          <div class="inv-card reveal">
+            <h4>Why we win</h4>
+            <ul class="win-list">
+              <li><b>Full‑stack moat</b> — design + firmware + manufacturing in one team.</li>
+              <li><b>Recurring revenue</b> — product platforms, licensing &amp; production contracts.</li>
+              <li><b>Asset‑light scale</b> — partner fabs + in‑house NPI line.</li>
+              <li><b>Policy tailwinds</b> — PLI &amp; Make in India incentives.</li>
+            </ul>
+          </div>
+
+          <div class="inv-card inv-road reveal">
+            <h4>Roadmap</h4>
+            <div class="road">
+              <div class="road-item done"><span>2025</span><p>Company founded · first 20 clients</p></div>
+              <div class="road-item done"><span>2026</span><p>In‑house NPI line · 4 product platforms</p></div>
+              <div class="road-item"><span>2027</span><p>Series A · volume SMT facility</p></div>
+              <div class="road-item"><span>2028</span><p>Global expansion · own EV powertrain line</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="inv-cta reveal">
+          <div>
+            <h3>Let’s build the future of electronics together.</h3>
+            <p>Request our pitch deck, financials and product roadmap.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary" data-subject="investor">Request Pitch Deck</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2>Trusted by <span class="grad-text">builders</span></h2>
+        </div>
+        <div class="testimonials">
+          <figure class="quote reveal">
+            <blockquote>“Electrovia took our napkin sketch to a certified BMS in under four months. Their team felt like an extension of ours.”</blockquote>
+            <figcaption><span class="q-av">AM</span><div><b>Founder</b><small>EV two‑wheeler startup</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“First‑pass yield on our sensor nodes went from 91% to 99%. The DFM feedback alone paid for the engagement.”</blockquote>
+            <figcaption><span class="q-av">SK</span><div><b>Head of Hardware</b><small>Industrial IoT company</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Fast, transparent and genuinely expert. We demoed working prototypes to investors six weeks after kickoff.”</blockquote>
+            <figcaption><span class="q-av">RP</span><div><b>CEO</b><small>AgriTech startup</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Have a hardware idea?<br/><span class="grad-text">Let’s power it up.</span></h2>
+          <p>Tell us about your project and an engineer will reply within one business day with next steps and a ballpark estimate.</p>
+          <div class="contact-info">
+            <a href="mailto:hello@electrovia.in"><span>✉</span>hello@electrovia.in</a>
+            <a href="tel:+910000000000"><span>☎</span>+91 00000 00000</a>
+            <p><span>⌖</span>India · Serving clients worldwide</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field-row">
+            <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
+            <label>Email<input type="email" name="email" required placeholder="you@company.com" /></label>
+          </div>
+          <label>I’m interested in
+            <select name="subject" id="subject">
+              <option value="project">Starting a project</option>
+              <option value="product">Buying a product</option>
+              <option value="investor">Investing in Electrovia</option>
+              <option value="partner">Partnership</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" required placeholder="Tell us about your idea, timeline and volumes…"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Send Message
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="url(#lg)"/><path d="M22 7 L12 22 H19 L17 33 L28 17 H21 Z" fill="#070b1a"/></svg>
+          <span>Electro<b>via</b></span>
+        </a>
+        <p class="muted">Designing, prototyping and manufacturing the electronics that power a smarter, electric world.</p>
+      </div>
+      <div><h5>Company</h5><a href="#about">About</a><a href="#process">Process</a><a href="#investors">Investors</a><a href="#contact">Careers</a></div>
+      <div><h5>Services</h5><a href="#services">PCB Design</a><a href="#services">Firmware</a><a href="#services">IoT</a><a href="#services">Manufacturing</a></div>
+      <div><h5>Newsletter</h5><p class="muted">Hardware insights, once a month.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.innerHTML='<p class=&quot;muted&quot;>Thanks for subscribing! ⚡</p>';">
+          <input type="email" required placeholder="Email address" aria-label="Email address" /><button class="btn btn-primary btn-sm" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Electrovia. All rights reserved.</p>
+      <p>Made with ⚡ in India</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
