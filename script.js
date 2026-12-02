@@ -192,12 +192,12 @@
       y: Math.floor(Math.random() * (H / g)) * g,
       dir: Math.floor(Math.random() * 4),
       life: 0, max: 60 + Math.random() * 160,
-      hue: Math.random() < 0.5 ? "34,211,238" : "168,85,247",
+      hue: Math.random() < 0.5 ? "6,182,212" : "139,92,246",
       trail: [],
     };
   };
   const step = () => {
-    ctx.fillStyle = "rgba(7,11,26,0.08)";
+    ctx.fillStyle = "rgba(247,248,253,0.09)";
     ctx.fillRect(0, 0, W, H);
     const g = GRID * dpr;
     const speed = 1.6 * dpr;
@@ -208,7 +208,7 @@
       }
       const px = n.x, py = n.y;
       if (n.dir === 0) n.x += speed; else if (n.dir === 1) n.y += speed; else if (n.dir === 2) n.x -= speed; else n.y -= speed;
-      ctx.strokeStyle = `rgba(${n.hue},0.5)`;
+      ctx.strokeStyle = `rgba(${n.hue},0.45)`;
       ctx.lineWidth = 1.2 * dpr;
       ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(n.x, n.y); ctx.stroke();
       ctx.fillStyle = `rgba(${n.hue},0.9)`;
