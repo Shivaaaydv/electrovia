@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — PCB Design, Firmware, IoT, EV Electronics & Manufacturing | Electrovia</title>
+  <meta name="description" content="End-to-end electronics product development: PCB design, embedded firmware, IoT, EV power electronics, rapid prototyping and EMS manufacturing." />
+  <meta property="og:title" content="Services — PCB Design, Firmware, IoT, EV Electronics & Manufacturing | Electrovia" />
+  <meta property="og:description" content="End-to-end electronics product development: PCB design, embedded firmware, IoT, EV power electronics, rapid prototyping and EMS manufacturing." />
+  <meta name="theme-color" content="#f7f8fd" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="services" id="top">
+  <canvas id="circuit-bg" aria-hidden="true"></canvas>
+  <div class="glow glow-1" aria-hidden="true"></div>
+  <div class="glow glow-2" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs reveal"><a href="index.html">Home</a><span>/</span><span>Services</span></div>
+        <h1 class="reveal">Everything your product needs, <span class="grad-text">under one roof</span></h1>
+        <p class="lead reveal">Pick a single service or hand us the whole journey. Either way, you get one accountable team and one clear plan.</p>
+        <div class="tabs reveal" style="margin:2rem 0 0">
+          <a class="tab" href="#pcb">PCB Design</a><a class="tab" href="#firmware">Firmware</a><a class="tab" href="#iot">IoT</a><a class="tab" href="#ev">EV &amp; Power</a><a class="tab" href="#proto">Prototyping</a><a class="tab" href="#ems">Manufacturing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:30px">
+      <div class="container">
+        <div class="split" id="pcb">
+          <div class="reveal">
+            <span class="eyebrow">01 · PCB Design &amp; Layout</span>
+            <h2>Boards designed to <span class="grad-text">work first time</span></h2>
+            <p>From simple two‑layer boards to 16‑layer HDI and rigid‑flex, we design PCBs that hit their electrical, thermal and cost targets — and sail through manufacturing.</p>
+            <div class="deliver"><div>Schematic capture &amp; review</div><div>Multi‑layer, HDI &amp; rigid‑flex</div><div>Signal &amp; power integrity</div><div>Thermal analysis</div><div>DFM / DFT reviews</div><div>Gerbers, BOM &amp; assembly files</div></div>
+            <div class="chips"><span>Altium</span><span>KiCad</span><span>OrCAD</span><span>HyperLynx</span></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#cffafe,#e0e7ff)">
+            <svg viewBox="0 0 120 90"><rect x="15" y="10" width="90" height="70" rx="6"/><rect x="45" y="30" width="30" height="30" rx="3"/><path d="M45 38H28V22M45 52H25v16M75 38h18V20M75 52h20v16M60 30V14M60 60v16"/><circle cx="28" cy="22" r="2.5"/><circle cx="25" cy="68" r="2.5"/><circle cx="93" cy="20" r="2.5"/><circle cx="95" cy="68" r="2.5"/></svg>
+            <div class="badge">Up to <b>16 layers</b> · HDI</div>
+          </div>
+        </div>
+
+        <div class="split flip" id="firmware">
+          <div class="reveal">
+            <span class="eyebrow">02 · Embedded Firmware</span>
+            <h2>Firmware that is <span class="grad-text">secure, efficient &amp; updatable</span></h2>
+            <p>We write production‑grade firmware for microcontrollers and embedded Linux — optimised for battery life, reliability and remote updates throughout your product's lifetime.</p>
+            <div class="deliver"><div>Bare‑metal &amp; RTOS</div><div>Embedded Linux &amp; Yocto</div><div>Bootloaders &amp; secure boot</div><div>OTA update systems</div><div>Device drivers &amp; BSPs</div><div>Unit &amp; hardware‑in‑loop tests</div></div>
+            <div class="chips"><span>C / C++</span><span>Rust</span><span>FreeRTOS</span><span>Zephyr</span><span>STM32</span><span>ESP32</span><span>nRF</span></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#ede9fe,#dbeafe)">
+            <svg viewBox="0 0 120 90"><rect x="15" y="12" width="90" height="66" rx="8"/><path d="M15 26h90"/><circle cx="24" cy="19" r="2"/><circle cx="32" cy="19" r="2"/><path d="M30 40l-8 8 8 8M90 40l8 8-8 8M66 36l-12 28"/></svg>
+            <div class="badge"><b>OTA‑ready</b> by default</div>
+          </div>
+        </div>
+
+        <div class="split" id="iot">
+          <div class="reveal">
+            <span class="eyebrow">03 · IoT &amp; Connectivity</span>
+            <h2>Connected products, <span class="grad-text">device to dashboard</span></h2>
+            <p>We build the whole IoT stack: the device, its wireless link, the cloud backend and the app your customers use. One team, one integrated system.</p>
+            <div class="deliver"><div>BLE, Wi‑Fi, LoRa, LTE‑M, NB‑IoT</div><div>Antenna design &amp; tuning</div><div>MQTT / cloud integration</div><div>Web dashboards</div><div>Mobile apps</div><div>Fleet &amp; device management</div></div>
+            <div class="chips"><span>AWS IoT</span><span>Azure</span><span>MQTT</span><span>LoRaWAN</span><span>Flutter</span></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#e0f2fe,#ccfbf1)">
+            <svg viewBox="0 0 120 90"><circle cx="60" cy="50" r="10"/><path d="M42 32a25 25 0 0 1 36 0M34 24a37 37 0 0 1 52 0M60 60v18M44 78h32"/></svg>
+            <div class="badge"><b>Device → cloud → app</b></div>
+          </div>
+        </div>
+
+        <div class="split flip" id="ev">
+          <div class="reveal">
+            <span class="eyebrow">04 · EV &amp; Power Electronics</span>
+            <h2>Electronics for the <span class="grad-text">electric revolution</span></h2>
+            <p>Battery management systems, motor controllers, chargers and converters engineered for safety, efficiency and Indian road conditions.</p>
+            <div class="deliver"><div>BMS (up to 800V)</div><div>BLDC / PMSM motor control</div><div>On‑board &amp; DC chargers</div><div>DC‑DC converters</div><div>Solar MPPT &amp; inverters</div><div>AIS‑156 / ISO 26262 aware design</div></div>
+            <div class="chips"><span>CAN</span><span>FOC</span><span>SiC / GaN</span><span>PLECS</span><span>LTspice</span></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#dcfce7,#cffafe)">
+            <svg viewBox="0 0 120 90"><rect x="18" y="28" width="76" height="36" rx="6"/><rect x="94" y="38" width="8" height="16" rx="2"/><path d="M60 32L48 48h12l-6 14"/></svg>
+            <div class="badge">BMS up to <b>800V</b></div>
+          </div>
+        </div>
+
+        <div class="split" id="proto">
+          <div class="reveal">
+            <span class="eyebrow">05 · Rapid Prototyping</span>
+            <h2>From idea to working prototype <span class="grad-text">in weeks</span></h2>
+            <p>Get something real in your hands — and your investors' hands — quickly. Our in‑house line turns around boards, enclosures and bring‑up fast.</p>
+            <div class="deliver"><div>Quick‑turn PCB assembly</div><div>3D‑printed enclosures</div><div>Board bring‑up &amp; debug</div><div>Proof‑of‑concept builds</div><div>Demo‑ready units</div><div>Iteration &amp; refinement</div></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#fce7f3,#ede9fe)">
+            <svg viewBox="0 0 120 90"><path d="M70 20a12 12 0 0 0-16 16L28 62l8 8 26-26a12 12 0 0 0 16-16l-7 7-7-2-2-7z"/></svg>
+            <div class="badge">Prototype in <b>~6 weeks</b></div>
+          </div>
+        </div>
+
+        <div class="split flip" id="ems">
+          <div class="reveal">
+            <span class="eyebrow">06 · Manufacturing (EMS)</span>
+            <h2>Production that <span class="grad-text">scales with you</span></h2>
+            <p>From a pilot run of 100 to production of 100,000+ units, we manage assembly, testing, quality and logistics with full traceability.</p>
+            <div class="deliver"><div>SMT &amp; THT assembly</div><div>AOI &amp; X‑ray inspection</div><div>Custom test jigs &amp; fixtures</div><div>Box‑build &amp; packaging</div><div>Component sourcing</div><div>Certification support (CE, FCC, BIS)</div></div>
+          </div>
+          <div class="svc-visual reveal" style="background:linear-gradient(135deg,#dbeafe,#f3e8ff)">
+            <svg viewBox="0 0 120 90"><path d="M15 78V40l18 10V40l18 10V28l30 14v36z"/><path d="M28 66h8M46 66h8M64 66h8M85 30V12h10v24"/></svg>
+            <div class="badge"><b>100 → 100,000+</b> units</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Engagement models</span>
+          <h2>Work with us <span class="grad-text">your way</span></h2>
+          <p>Every project is different. Choose the model that fits your stage, budget and team.</p>
+        </div>
+        <div class="plans">
+          <div class="plan reveal">
+            <h3>Design Sprint</h3>
+            <p>For teams that need expert engineering on a specific part of their product.</p>
+            <div class="price">Fixed scope <small>· milestone pricing</small></div>
+            <ul><li>Schematic, PCB or firmware module</li><li>Design review &amp; DFM report</li><li>Production‑ready files</li><li>2 revision rounds</li></ul>
+            <a href="contact.html?topic=project" class="btn btn-ghost btn-block">Get a quote</a>
+          </div>
+          <div class="plan featured reveal">
+            <span class="ribbon">Most popular</span>
+            <h3>Idea → Prototype</h3>
+            <p>For startups that need a working, demo‑ready product to show customers and investors.</p>
+            <div class="price">From 6 weeks <small>· fixed milestones</small></div>
+            <ul><li>Full hardware + firmware design</li><li>Enclosure design</li><li>5–20 functional prototypes</li><li>Testing &amp; bring‑up report</li><li>Weekly progress calls</li></ul>
+            <a href="contact.html?topic=project" class="btn btn-primary btn-block">Start your project</a>
+          </div>
+          <div class="plan reveal">
+            <h3>Turnkey Product</h3>
+            <p>For companies that want one partner from concept to mass production.</p>
+            <div class="price">End‑to‑end <small>· per‑unit pricing at scale</small></div>
+            <ul><li>Everything in Idea → Prototype</li><li>Certification support</li><li>Pilot &amp; volume production</li><li>Supply‑chain management</li><li>Lifetime engineering support</li></ul>
+            <a href="contact.html?topic=project" class="btn btn-ghost btn-block">Talk to sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, <span class="grad-text">answered</span></h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>How much does it cost to develop an electronic product?</summary><p>It depends on complexity, certifications and volumes. A simple sensor device can start from a few lakh rupees, while complex EV or industrial systems cost more. After a free consultation we send a clear, milestone‑based quote — no hidden costs.</p></details>
+          <details class="reveal"><summary>How long does it take to go from idea to prototype?</summary><p>Most projects reach a working prototype in around 6–10 weeks. Simple boards can be faster; products needing custom power electronics or certifications take longer. We share a detailed timeline before we start.</p></details>
+          <details class="reveal"><summary>Who owns the design files and IP?</summary><p>You do — 100%. We sign an NDA before discussing your project, and all schematics, layouts, firmware source code and documentation are transferred to you.</p></details>
+          <details class="reveal"><summary>Can you work with my existing design or team?</summary><p>Absolutely. We regularly review, fix and optimise existing designs, take over stalled projects, or work alongside in‑house teams as an extension of your engineering department.</p></details>
+          <details class="reveal"><summary>What is your minimum order quantity for manufacturing?</summary><p>We support pilot runs from around 100 units and scale to 100,000+ units. For prototypes, we build as few as 5 units.</p></details>
+          <details class="reveal"><summary>Do you help with certifications?</summary><p>Yes. We design with CE, FCC, BIS and automotive standards in mind, run pre‑compliance tests in‑house, and coordinate with accredited labs for final certification.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div><h2>Not sure where to start?</h2><p>Book a free 30‑minute consultation. We'll review your idea and recommend the fastest, most cost‑effective path to market.</p></div>
+          <div class="cta-actions"><a href="contact.html" class="btn btn-primary">Book free consultation</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

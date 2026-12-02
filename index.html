@@ -14,33 +14,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="home" id="top">
   <canvas id="circuit-bg" aria-hidden="true"></canvas>
   <div class="glow glow-1" aria-hidden="true"></div>
   <div class="glow glow-2" aria-hidden="true"></div>
 
   <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <div class="container nav-inner">
-      <a href="#home" class="logo" aria-label="Electrovia home">
-        <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
-          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
-          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#lg)"/>
-          <path d="M22 7 L12 22 H19 L17 33 L28 17 H21 Z" fill="#070b1a"/>
-        </svg>
-        <span>Electro<b>via</b></span>
-      </a>
-      <nav class="nav-links" id="nav-links">
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="#industries">Industries</a>
-        <a href="#process">Process</a>
-        <a href="#investors">Investors</a>
-        <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
-      </nav>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-    </div>
-  </header>
+  <div id="site-header"></div>
 
   <main>
     <!-- ============ HERO ============ -->
@@ -51,9 +31,9 @@
           <h1 class="reveal">Powering the next generation of <span class="grad-text typed" id="typed">smart electronics</span></h1>
           <p class="lead reveal">Electrovia turns bold hardware ideas into reliable, market‑ready products. PCB design, embedded firmware, IoT and EV power electronics — engineered, prototyped and manufactured under one roof.</p>
           <div class="hero-cta reveal">
-            <a href="#contact" class="btn btn-primary">Start Your Project
+            <a href="contact.html" class="btn btn-primary">Start Your Project
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a href="#investors" class="btn btn-ghost">Investor Overview</a>
+            <a href="investors.html" class="btn btn-ghost">Investor Overview</a>
           </div>
           <div class="hero-trust reveal">
             <div class="avatars"><span>A</span><span>K</span><span>R</span><span>+</span></div>
@@ -168,6 +148,7 @@
             <ul><li>AOI &amp; X‑ray inspection</li><li>Custom test jigs</li><li>Supply‑chain sourcing</li></ul>
           </article>
         </div>
+        <div class="more reveal"><a href="services.html" class="btn btn-ghost">Explore all services →</a></div>
       </div>
     </section>
 
@@ -192,39 +173,40 @@
             <div class="product-art art-1"><svg viewBox="0 0 120 80"><rect x="20" y="15" width="80" height="50" rx="8"/><circle cx="45" cy="40" r="10"/><path d="M65 30h22M65 40h16M65 50h20"/></svg><span class="tag">IoT</span></div>
             <h3>Nexa IoT Gateway</h3>
             <p>Multi‑protocol edge gateway with BLE 5.3, Wi‑Fi 6, LoRaWAN and LTE‑M fallback.</p>
-            <div class="product-foot"><span>From ₹4,999</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#nexa">View specs →</a></div>
           </article>
           <article class="product reveal" data-cat="ev">
             <div class="product-art art-2"><svg viewBox="0 0 120 80"><rect x="15" y="22" width="80" height="36" rx="6"/><rect x="95" y="33" width="8" height="14" rx="2"/><path d="M58 28l-10 14h10l-6 12"/></svg><span class="tag">EV</span></div>
             <h3>VoltGuard BMS</h3>
             <p>Smart 16S battery management system with active balancing, CAN and cloud telemetry.</p>
-            <div class="product-foot"><span>From ₹7,499</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#voltguard">View specs →</a></div>
           </article>
           <article class="product reveal" data-cat="industrial">
             <div class="product-art art-3"><svg viewBox="0 0 120 80"><rect x="20" y="12" width="80" height="56" rx="6"/><path d="M32 52l14-16 12 10 20-22 10 8"/></svg><span class="tag">Industrial</span></div>
             <h3>SenseCore Monitor</h3>
             <p>Predictive‑maintenance node with vibration, temperature &amp; current sensing and on‑device AI.</p>
-            <div class="product-foot"><span>From ₹3,299</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#sensecore">View specs →</a></div>
           </article>
           <article class="product reveal" data-cat="ev">
             <div class="product-art art-4"><svg viewBox="0 0 120 80"><circle cx="60" cy="40" r="24"/><circle cx="60" cy="40" r="8"/><path d="M60 16v8M60 56v8M36 40h8M76 40h8"/></svg><span class="tag">EV</span></div>
             <h3>DriveX Motor Controller</h3>
             <p>Field‑oriented BLDC/PMSM controller for 2‑ and 3‑wheelers, up to 5 kW continuous.</p>
-            <div class="product-foot"><span>From ₹9,999</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#drivex">View specs →</a></div>
           </article>
           <article class="product reveal" data-cat="iot">
             <div class="product-art art-5"><svg viewBox="0 0 120 80"><rect x="40" y="10" width="40" height="60" rx="8"/><circle cx="60" cy="56" r="4"/><path d="M50 22h20M50 30h20M50 38h12"/></svg><span class="tag">IoT</span></div>
             <h3>Pulse Wearable Kit</h3>
             <p>Ultra‑low‑power wearable dev platform with nRF52, IMU, heart‑rate and 14‑day battery life.</p>
-            <div class="product-foot"><span>From ₹2,499</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#pulse">View specs →</a></div>
           </article>
           <article class="product reveal" data-cat="industrial">
             <div class="product-art art-6"><svg viewBox="0 0 120 80"><rect x="18" y="18" width="84" height="44" rx="6"/><path d="M30 30h10v20H30zM48 30h10v20H48zM66 30h10v20H66zM84 30h6v20h-6z"/></svg><span class="tag">Industrial</span></div>
             <h3>Relaya Smart PLC</h3>
             <p>Compact DIN‑rail controller with Modbus, MQTT and a no‑code automation builder.</p>
-            <div class="product-foot"><span>From ₹6,499</span><a href="#contact">Enquire →</a></div>
+            <div class="product-foot"><span>Price on request</span><a href="products.html#relaya">View specs →</a></div>
           </article>
         </div>
+        <div class="more reveal"><a href="products.html" class="btn btn-ghost">View full specifications →</a></div>
       </div>
     </section>
 
@@ -333,7 +315,7 @@
             <h3>Let’s build the future of electronics together.</h3>
             <p>Request our pitch deck, financials and product roadmap.</p>
           </div>
-          <a href="#contact" class="btn btn-primary" data-subject="investor">Request Pitch Deck</a>
+          <a href="investors.html#deck" class="btn btn-primary">Request Pitch Deck</a>
         </div>
       </div>
     </section>
@@ -362,67 +344,27 @@
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
+    <!-- ============ CTA ============ -->
     <section class="section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <span class="eyebrow">Get in touch</span>
-          <h2>Have a hardware idea?<br/><span class="grad-text">Let’s power it up.</span></h2>
-          <p>Tell us about your project and an engineer will reply within one business day with next steps and a ballpark estimate.</p>
-          <div class="contact-info">
-            <a href="mailto:hello@electrovia.in"><span>✉</span>hello@electrovia.in</a>
-            <a href="tel:+910000000000"><span>☎</span>+91 00000 00000</a>
-            <p><span>⌖</span>India · Serving clients worldwide</p>
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <span class="eyebrow">Get in touch</span>
+            <h2>Have a hardware idea?<br/><span class="grad-text">Let’s power it up.</span></h2>
+            <p>Tell us about your project and an engineer will reply within one business day with next steps and a ballpark estimate.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary">Start Your Project
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="about.html" class="btn btn-ghost">Meet Electrovia</a>
           </div>
         </div>
-
-        <form class="contact-form reveal" id="contact-form" novalidate>
-          <div class="field-row">
-            <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
-            <label>Email<input type="email" name="email" required placeholder="you@company.com" /></label>
-          </div>
-          <label>I’m interested in
-            <select name="subject" id="subject">
-              <option value="project">Starting a project</option>
-              <option value="product">Buying a product</option>
-              <option value="investor">Investing in Electrovia</option>
-              <option value="partner">Partnership</option>
-            </select>
-          </label>
-          <label>Message<textarea name="message" rows="5" required placeholder="Tell us about your idea, timeline and volumes…"></textarea></label>
-          <button type="submit" class="btn btn-primary btn-block">Send Message
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="form-note" id="form-note" role="status"></p>
-        </form>
       </div>
     </section>
   </main>
 
   <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>
-        <a href="#home" class="logo">
-          <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="url(#lg)"/><path d="M22 7 L12 22 H19 L17 33 L28 17 H21 Z" fill="#070b1a"/></svg>
-          <span>Electro<b>via</b></span>
-        </a>
-        <p class="muted">Designing, prototyping and manufacturing the electronics that power a smarter, electric world.</p>
-      </div>
-      <div><h5>Company</h5><a href="#about">About</a><a href="#process">Process</a><a href="#investors">Investors</a><a href="#contact">Careers</a></div>
-      <div><h5>Services</h5><a href="#services">PCB Design</a><a href="#services">Firmware</a><a href="#services">IoT</a><a href="#services">Manufacturing</a></div>
-      <div><h5>Newsletter</h5><p class="muted">Hardware insights, once a month.</p>
-        <form class="newsletter" onsubmit="event.preventDefault(); this.innerHTML='<p class=&quot;muted&quot;>Thanks for subscribing! ⚡</p>';">
-          <input type="email" required placeholder="Email address" aria-label="Email address" /><button class="btn btn-primary btn-sm" type="submit">Join</button>
-        </form>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>© <span id="year"></span> Electrovia. All rights reserved.</p>
-      <p>Made with ⚡ in India</p>
-    </div>
-  </footer>
-
-  <a href="#home" class="to-top" id="to-top" aria-label="Back to top">↑</a>
+  <div id="site-footer"></div>
   <script src="script.js"></script>
 </body>
 </html>
